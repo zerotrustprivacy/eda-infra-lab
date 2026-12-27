@@ -1,0 +1,20 @@
+services:
+  mock-flexlm:
+    image: python:3.11-slim
+    volumes:
+      - ./mock_flexlm.py:/app/mock_flexlm.py
+    command: python /app/mock_flexlm.py
+    ports:
+      - "9319:9319"
+
+  prometheus:
+    image: prom/prometheus:latest
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      - "9090:9090"
+
+  grafana:
+    image: grafana/grafana:latest
+    ports:
+      - "3001:3000"
