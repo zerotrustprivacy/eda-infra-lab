@@ -8,7 +8,8 @@ A hands-on home lab simulating a semiconductor compute farm, EDA license observa
 * **Observability:** Docker Compose, Prometheus, Grafana, Python (custom mock FlexLM exporter)
 * **Automation:** Python, Bash, Cron
 
-<img width="1017" height="662" alt="Screenshot 2026-12-26 175646" src="https://github.com/user-attachments/assets/9d6ece1a-1f11-4f28-a8e7-5150de919939" />
+<img width="1560" height="717" alt="Screenshot 2026-12-26 183746" src="https://github.com/user-attachments/assets/407d7943-b60c-4f15-89d3-0363da40806c" />
+
 
 ## Project Structure
 ```text
